@@ -10,7 +10,7 @@ Papers and code from my bachelor's degree in International Economics and Trade a
 | [Momentum in tennis: Wimbledon 2023](mcm-2024-wimbledon-momentum/) | 2024 | MCM Problem C, Honorable Mention (team) | Bayesian optimization, hypothesis tests, random forest | Paper (EN) |
 | [Digital-services trade along the Belt and Road](digital-services-trade-bri/) | 2024 | National Business Elite Challenge, International Trade (team) | Stochastic frontier gravity model, mediation analysis | Paper (CN) |
 
-I later rebuilt the air-quality project with a split by year, simple baselines and unit tests. That version is in [pm25-forecast](https://github.com/CarolineZOU/pm25-forecast).
+I later rebuilt the air-quality project with a split by year, simple baselines and unit tests. That version is in [pm25-forecast](https://github.com/CarolineZOU/pm25-forecast). I also redid the tennis project, this time taking the serve into account, in [wimbledon-momentum](https://github.com/CarolineZOU/wimbledon-momentum).
 
 ## Air-quality forecasting for three cities (HO-STGCN)
 
@@ -47,6 +47,8 @@ The firm data come from commercial databases, so I can't share them here.
 ## Momentum in tennis: Wimbledon 2023
 
 Our entry for MCM 2024 Problem C. We built a point-by-point momentum index, with weights set by Bayesian optimization, and tested whether swings in a match look random. A random forest then predicts when momentum will shift. We also tried the model on women's singles matches.
+
+The paper concludes that momentum is not random, but its simulations ignore who is serving. When I [redid the test](https://github.com/CarolineZOU/wimbledon-momentum) with the serve included, I found no clear evidence of momentum.
 
 ## Digital-services trade along the Belt and Road
 
